@@ -2,7 +2,7 @@
 # requirements.txt keeps version ranges for people running from source; CI and
 # releases install with "-c constraints-ci.txt" so a new upstream release can't
 # slip into the exe unreviewed. Bump these on purpose (Dependabot opens PRs).
-PySide6==6.12.0
+PySide6==6.12.1
 shiboken6==6.12.0
 PySide6_Essentials==6.12.0
 PySide6_Addons==6.12.0
