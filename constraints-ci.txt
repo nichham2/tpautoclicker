@@ -4,7 +4,7 @@
 # slip into the exe unreviewed. Bump these on purpose (Dependabot opens PRs).
 PySide6==6.12.0
 shiboken6==6.12.0
-PySide6_Essentials==6.12.0
+PySide6_Essentials==6.12.1
 PySide6_Addons==6.12.0
 keyboard==0.13.5
 mouse==0.7.1
